@@ -1,0 +1,7 @@
+{
+  "name": "SPOTTED.",
+  "description": "A smart restaurant reservation and bill splitting application for the modern foodie.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
